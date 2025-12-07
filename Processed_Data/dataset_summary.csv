@@ -1,0 +1,6 @@
+Dataset,Rows,Columns
+Customers,50000,8
+Products,12,13
+Transactions,100000,11
+Transaction Details,199810,6
+Merged,199810,34
